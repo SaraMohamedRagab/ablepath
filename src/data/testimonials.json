@@ -1,0 +1,18 @@
+[
+  {
+    "id": "test-001",
+    "name": "Dean Combs",
+    "quote": "The magnifier changed how I read my mail again. It is simple, and it just works.",
+    "purchase": "Bought the Handheld LED magnifier",
+    "photo": "/images/testimonials/customer-1.png",
+    "verified": true
+  },
+  {
+    "id": "test-002",
+    "name": "Clara Smith",
+    "quote": "Fast shipping, and a real person answered my questions before I even ordered.",
+    "purchase": "Bought the Talking kitchen scale",
+    "photo": "/images/testimonials/customer-2.png",
+    "verified": true
+  }
+]

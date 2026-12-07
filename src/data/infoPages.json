@@ -1,0 +1,132 @@
+{
+  "about": {
+    "title": "About AblePath",
+    "intro": "Practical products and honest guidance for living independently.",
+    "sections": [
+      {
+        "heading": "Why we started",
+        "paragraphs": [
+          "Finding the right everyday aid is harder than it should be. Product pages are full of jargon, and it is hard to know what will actually help with the thing you want to do.",
+          "AblePath sorts products by what you want to make easier, like reading letters or cooking safely, and explains each one in plain words."
+        ]
+      },
+      {
+        "heading": "How we work",
+        "paragraphs": [
+          "Real people answer the phone, Monday to Friday. We will tell you if a product is not right for you, even if that means you do not buy it.",
+          "Our own website is built to be used with screen readers, keyboards, zoom and voice control. You can change text size, contrast and spacing with Accessibility preferences at the top of every page."
+        ]
+      }
+    ]
+  },
+  "how-we-choose": {
+    "title": "How we choose products",
+    "intro": "Every product we sell has to pass the same checks.",
+    "sections": [
+      {
+        "heading": "Tested by the people who use them",
+        "paragraphs": [
+          "Before we stock a product, people with the matching need use it at home for at least two weeks. If it is fiddly, confusing or breaks, we do not sell it."
+        ]
+      },
+      {
+        "heading": "Clear about who it is not for",
+        "paragraphs": [
+          "Each product page has a \"Not ideal for\" list. We would rather you find out before you buy than after."
+        ]
+      },
+      {
+        "heading": "Nobody pays to be listed",
+        "paragraphs": [
+          "Brands cannot pay for a better place on our pages or in our guides. The order you see is based on reviews and how often people return things."
+        ]
+      }
+    ]
+  },
+  "delivery": {
+    "title": "Delivery and returns",
+    "intro": "Free delivery on orders over $75, and 30 days to change your mind.",
+    "sections": [
+      {
+        "heading": "Delivery",
+        "paragraphs": [
+          "Items in stock ship in 1 to 2 business days. Standard delivery takes 3 to 5 business days and costs $5.95, or nothing on orders over $75.",
+          "We email you when your order ships, with a link to track it. You can also track it on the Track an order page."
+        ]
+      },
+      {
+        "heading": "Returns",
+        "paragraphs": [
+          "You have 30 days to return anything, even if you have used it. Call us or use Your orders in your account, and we will send a prepaid return label.",
+          "We refund you within 5 business days of receiving the item."
+        ]
+      },
+      {
+        "heading": "Need help with an order?",
+        "paragraphs": [
+          "Call 1-800-555-0123, Monday to Friday, 9am to 5pm. We can arrange delivery to a neighbour or a different address, or call ahead before the driver arrives."
+        ]
+      }
+    ]
+  },
+  "accessibility": {
+    "title": "Accessibility statement",
+    "intro": "We want everyone to be able to use this website, including people who use assistive technology.",
+    "sections": [
+      {
+        "heading": "What we aim for",
+        "paragraphs": [
+          "This website aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA. You should be able to use it with a keyboard only, a screen reader, voice control, zoom up to 400%, and with animations turned off."
+        ]
+      },
+      {
+        "heading": "Settings you can change",
+        "paragraphs": [
+          "Accessibility preferences, at the top of every page, let you choose light, dark or high-contrast colours, larger text, wider line spacing, an easy-read font, underlined links and paused animations. Your choices are remembered on this device."
+        ]
+      },
+      {
+        "heading": "Known problems",
+        "paragraphs": [
+          "Some product photos do not yet have detailed descriptions. We are adding them, starting with the most viewed products."
+        ]
+      },
+      {
+        "heading": "Tell us about a problem",
+        "paragraphs": [
+          "If something does not work for you, call 1-800-555-0123 or email access@ablepath.example. We reply within 2 business days, and we can send any information in a format that suits you."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy",
+    "intro": "What we collect, why, and what you can ask us to do with it.",
+    "sections": [
+      {
+        "heading": "What we collect",
+        "paragraphs": [
+          "Your name, email, delivery address and order history when you buy from us or create an account. We do not store your full card number."
+        ]
+      },
+      {
+        "heading": "What we use it for",
+        "paragraphs": [
+          "To deliver your orders, answer your questions and, only if you ask us to, send you our monthly guides email. We never sell your information."
+        ]
+      },
+      {
+        "heading": "Your choices",
+        "paragraphs": [
+          "You can ask to see, correct or delete your information at any time. Call 1-800-555-0123 or email privacy@ablepath.example."
+        ]
+      },
+      {
+        "heading": "On this device",
+        "paragraphs": [
+          "Your accessibility preferences, cart and wishlist are saved in your browser so they are still there next time. Clearing your browser data removes them."
+        ]
+      }
+    ]
+  }
+}

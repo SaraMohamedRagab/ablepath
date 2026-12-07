@@ -1,0 +1,16 @@
+[
+  {
+    "number": "A1043",
+    "placed": "2 October",
+    "productId": "prod-001",
+    "status": "On its way. Arrives Thursday, 9 October.",
+    "delivered": false
+  },
+  {
+    "number": "A0987",
+    "placed": "14 August",
+    "productId": "prod-007",
+    "status": "Delivered on 19 August.",
+    "delivered": true
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "vision",
+    "label": "Vision",
+    "description": "Magnifiers, large print, screen readers",
+    "intro": "Tools for reading, using screens and everyday tasks with low vision. Start with what you want to make easier.",
+    "image": "/images/needs/vision.jpg",
+    "alt": "",
+    "link": "/vision",
+    "guide": "digital-magnifier",
+    "tasks": [
+      {
+        "id": "reading",
+        "label": "Reading",
+        "hint": "Letters, labels, books"
+      },
+      {
+        "id": "screens",
+        "label": "Using screens",
+        "hint": "Phones, computers, TV"
+      },
+      {
+        "id": "everyday",
+        "label": "Everyday tasks",
+        "hint": "Time, cooking, marking"
+      },
+      {
+        "id": "getting-around",
+        "label": "Getting around",
+        "hint": "Lighting and canes"
+      }
+    ],
+    "help": {
+      "text": "Our short guide explains the difference between magnifiers, or the assistant can narrow it down for you.",
+      "guideLabel": "Read the magnifier guide",
+      "guideLink": "/guides/digital-magnifier"
+    }
+  },
+  {
+    "id": "hearing",
+    "label": "Hearing",
+    "description": "Amplifiers, alerts, captioned devices",
+    "intro": "Tools for conversations, phone calls and alerts around the home with hearing loss. Start with what you want to make easier.",
+    "image": "/images/needs/hearing.jpg",
+    "alt": "",
+    "link": "/hearing",
+    "guide": "hearing-amplifier-questions",
+    "tasks": []
+  },
+  {
+    "id": "mobility",
+    "label": "Mobility",
+    "description": "Walking aids, reachers, transfer support",
+    "intro": "Tools for walking, reaching and moving around safely at home and outside. Start with what you want to make easier.",
+    "image": "/images/needs/mobility.jpg",
+    "alt": "",
+    "link": "/mobility",
+    "guide": "adapting-your-home",
+    "tasks": []
+  },
+  {
+    "id": "daily-living",
+    "label": "Daily living",
+    "description": "Kitchen, dressing, bathroom aids",
+    "intro": "Tools for cooking, dressing and bathing with less effort. Start with what you want to make easier.",
+    "image": "/images/needs/daily-living.jpg",
+    "alt": "",
+    "link": "/daily-living",
+    "guide": "adapting-your-home",
+    "tasks": []
+  },
+  {
+    "id": "technology",
+    "label": "Technology",
+    "description": "Switches, mounts, adapted controls",
+    "intro": "Tools for using phones, computers and controls in a way that works for you. Start with what you want to make easier.",
+    "image": "/images/needs/technology.jpg",
+    "alt": "",
+    "link": "/technology",
+    "guide": "low-vision-phone-setup",
+    "tasks": []
+  },
+  {
+    "id": "communication",
+    "label": "Communication",
+    "description": "Speech aids and talking products",
+    "intro": "Tools for speaking, being understood and keeping in touch. Start with what you want to make easier.",
+    "image": "/images/needs/communication.jpg",
+    "alt": "",
+    "link": "/communication",
+    "tasks": []
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "primary": [
+    { "label": "Guides", "href": "/guides" },
+    { "label": "Support", "href": "/support" }
+  ]
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Practical products and honest guidance for living independently. Shop by need, with plain-language advice and help choosing what fits you."
+    />
+    <title>AblePath – accessible products for everyday life</title>
+    <script>
+      // apply saved preferences before the page draws, so dark mode doesn't flash white
+      try {
+        const p = JSON.parse(localStorage.getItem('ablepath-preferences'))
+        if (p) {
+          const html = document.documentElement
+          html.dataset.theme = p.theme
+          html.dataset.textSize = p.textSize
+          html.dataset.lineSpacing = p.lineSpacing
+          html.classList.toggle('underline-links', p.underlineLinks)
+          html.classList.toggle('easy-read', p.easyReadFont)
+          html.classList.toggle('pause-animations', p.pauseAnimations)
+        }
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

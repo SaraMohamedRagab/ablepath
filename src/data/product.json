@@ -1,0 +1,268 @@
+[
+  {
+    "id": "prod-001",
+    "name": "Handheld LED Magnifier",
+    "category": "vision",
+    "task": "reading",
+    "featured": true,
+    "price": 28.89,
+    "rating": 4.6,
+    "reviewCount": 142,
+    "image": "/images/products/led-magnifier.jpg",
+    "alt": "Handheld magnifier with a built-in LED light and green-tinted lens",
+    "description": "3x magnification with built-in LED lighting for reading small print, labels, and menus.",
+    "tags": ["Large buttons", "Rechargeable"],
+    "inStock": true,
+    "details": {
+      "summary": "A lightweight magnifier with 3× zoom and a built-in light, for reading letters, labels and medicine bottles without straining your eyes.",
+      "extraTags": ["Light, 180 g"],
+      "gallery": [
+        {
+          "src": "/images/products/led-magnifier.jpg",
+          "alt": "Handheld LED magnifier, front view",
+          "caption": "front view"
+        },
+        {
+          "src": "/images/products/led-magnifier-light.jpg",
+          "alt": "Handheld LED magnifier with the light switched on",
+          "caption": "light switched on"
+        },
+        {
+          "src": "/images/products/led-magnifier-hand.jpg",
+          "alt": "Handheld LED magnifier held in a hand, to show its size",
+          "caption": "size compared with a hand"
+        },
+        {
+          "src": "/images/products/led-magnifier-letter.jpg",
+          "alt": "Handheld LED magnifier in use on a letter",
+          "caption": "in use on a letter"
+        }
+      ],
+      "options": {
+        "label": "Magnification",
+        "choices": [
+          {
+            "id": "3x",
+            "label": "3×",
+            "hint": "Everyday reading"
+          },
+          {
+            "id": "5x",
+            "label": "5×",
+            "hint": "Small print and labels"
+          }
+        ]
+      },
+      "goodFor": [
+        "Reading letters, bills and recipes",
+        "Mild to moderate low vision",
+        "Checking labels and medicine bottles",
+        "Hands that tire easily, at 180 g"
+      ],
+      "notIdealFor": [
+        "Reading for long periods (try a stand magnifier)",
+        "Very low vision (a video magnifier can zoom further)",
+        "Hands with a strong tremor (a stand magnifier is steadier)"
+      ],
+      "features": [
+        "3× glass lens that does not scratch easily",
+        "Bright LED light with one large button",
+        "Rechargeable by USB, about 8 hours per charge",
+        "Non-slip grip, sized for small or large hands"
+      ],
+      "inTheBox": "Magnifier, USB charging cable, soft pouch, large print instructions.",
+      "specs": [
+        ["Magnification", "3× (5× option available)"],
+        ["Lens size", "75 mm"],
+        ["Weight", "180 g"],
+        ["Light", "LED, one brightness level"],
+        ["Battery", "Rechargeable, about 8 hours"],
+        ["Warranty", "2 years"]
+      ],
+      "reviews": [
+        {
+          "rating": 5,
+          "title": "I can read my own mail again",
+          "text": "The light makes a real difference in the evening. The button is big enough that I find it without looking.",
+          "author": "Dean C., bought 3×"
+        },
+        {
+          "rating": 4,
+          "title": "Good, but get the 5× for small print",
+          "text": "Perfect for letters. For medicine labels I ended up wanting more zoom. Support helped me swap it.",
+          "author": "Maria L., bought 3×"
+        }
+      ],
+      "related": ["prod-005", "prod-006", "prod-008"]
+    }
+  },
+  {
+    "id": "prod-002",
+    "name": "Talking Kitchen Scale",
+    "category": "daily-living",
+    "featured": true,
+    "price": 24.99,
+    "rating": 4.8,
+    "reviewCount": 89,
+    "image": "/images/products/talking-scale.png",
+    "alt": "Black digital kitchen scale with a raised display and control buttons",
+    "description": "Announces weight aloud for safe, independent cooking and baking.",
+    "tags": ["Speaks aloud", "Large display"],
+    "inStock": true
+  },
+  {
+    "id": "prod-003",
+    "name": "Adjustable Phone Holder",
+    "category": "mobility",
+    "featured": true,
+    "price": 24.99,
+    "rating": 4.5,
+    "reviewCount": 63,
+    "image": "/images/products/phone-holder.png",
+    "alt": "Black adjustable phone holder mount with two clamp arms",
+    "description": "Hands-free viewing angle for wheelchair or bedside use.",
+    "tags": ["One-handed use", "Bed or chair"],
+    "inStock": true
+  },
+  {
+    "id": "prod-004",
+    "name": "Portable Document Scanner",
+    "category": "vision",
+    "task": "reading",
+    "featured": true,
+    "price": 39.99,
+    "rating": 4.7,
+    "reviewCount": 51,
+    "image": "/images/products/document-scanner.png",
+    "alt": "White portable document scanner with a flatbed lid open",
+    "description": "Scans and reads printed text aloud in seconds.",
+    "tags": ["Reads aloud", "Works offline"],
+    "inStock": true
+  },
+  {
+    "id": "prod-005",
+    "name": "Stand Magnifier",
+    "category": "vision",
+    "task": "reading",
+    "price": 34.99,
+    "rating": 4.7,
+    "reviewCount": 88,
+    "image": "/images/products/stand-magnifier.jpg",
+    "alt": "",
+    "description": "Rests on the page, so your hands stay free.",
+    "tags": ["Hands-free", "Steady"],
+    "inStock": true,
+    "details": {
+      "summary": "A magnifier that rests on the page, so both hands stay free for turning pages or holding a pen.",
+      "goodFor": [
+        "Reading books, newspapers and recipes at a table",
+        "Hands that tire or shake when holding a magnifier",
+        "Doing puzzles and filling in forms",
+        "Mild to moderate low vision"
+      ],
+      "notIdealFor": [
+        "Reading on the move (try a handheld magnifier)",
+        "Very small print on bottles and labels (a video magnifier can zoom further)"
+      ],
+      "features": [
+        "Stands steady on the page, no need to hold it",
+        "Wide lens shows a whole line of text at once",
+        "Non-slip feet that do not mark paper",
+        "Folds flat to fit in a drawer"
+      ],
+      "inTheBox": "Stand magnifier, cleaning cloth, large print instructions.",
+      "specs": [
+        ["Magnification", "2×"],
+        ["Lens size", "100 mm"],
+        ["Weight", "250 g"],
+        ["Light", "None"],
+        ["Warranty", "2 years"]
+      ],
+      "related": ["prod-001", "prod-006", "prod-008"]
+    }
+  },
+  {
+    "id": "prod-006",
+    "name": "Video Magnifier",
+    "category": "vision",
+    "task": "reading",
+    "price": 189,
+    "rating": 4.8,
+    "reviewCount": 61,
+    "image": "/images/products/video-magnifier.jpg",
+    "alt": "",
+    "description": "Up to 20× zoom on a 5-inch screen.",
+    "tags": ["High contrast", "Large buttons"],
+    "inStock": true
+  },
+  {
+    "id": "prod-007",
+    "name": "Talking Watch",
+    "category": "vision",
+    "task": "everyday",
+    "price": 39.99,
+    "rating": 4.5,
+    "reviewCount": 203,
+    "image": "/images/products/talking-watch.jpg",
+    "alt": "",
+    "description": "Says the time out loud at the press of a button.",
+    "tags": ["Speaks aloud", "One button"],
+    "inStock": true
+  },
+  {
+    "id": "prod-008",
+    "name": "Reading Light",
+    "category": "vision",
+    "task": "getting-around",
+    "price": 44.5,
+    "rating": 4.6,
+    "reviewCount": 117,
+    "image": "/images/products/reading-light.jpg",
+    "alt": "",
+    "description": "Bright, flicker-free light that clips to a table.",
+    "tags": ["No flicker", "Adjustable"],
+    "inStock": true
+  },
+  {
+    "id": "prod-009",
+    "name": "Large Print Keyboard",
+    "category": "vision",
+    "task": "screens",
+    "price": 32.99,
+    "rating": 4.7,
+    "reviewCount": 96,
+    "image": "/images/products/large-print-keyboard.jpg",
+    "alt": "",
+    "description": "High-contrast yellow keys with bold letters.",
+    "tags": ["High contrast", "Plug and play"],
+    "inStock": true
+  },
+  {
+    "id": "prod-010",
+    "name": "Large Print Playing Cards",
+    "category": "vision",
+    "task": "everyday",
+    "price": 9.99,
+    "rating": 4.9,
+    "reviewCount": 310,
+    "image": "/images/products/large-print-cards.jpg",
+    "alt": "",
+    "description": "Jumbo numbers that are easy to read.",
+    "tags": ["Jumbo print"],
+    "inStock": true
+  },
+  {
+    "id": "prod-011",
+    "name": "Bump Dots",
+    "category": "vision",
+    "task": "everyday",
+    "price": 7.49,
+    "rating": 4.8,
+    "reviewCount": 254,
+    "image": "/images/products/bump-dots.jpg",
+    "alt": "",
+    "description": "Raised dots to mark buttons on appliances.",
+    "tags": ["Tactile", "Peel and stick"],
+    "inStock": true
+  }
+]

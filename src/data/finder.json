@@ -1,0 +1,182 @@
+{
+  "needs": [
+    {
+      "id": "reading",
+      "label": "Reading",
+      "hint": "Letters, books, labels, screens",
+      "question": "What do you mostly read?",
+      "details": [
+        {
+          "id": "letters",
+          "label": "Letters and bills",
+          "products": ["prod-001", "prod-004", "prod-005", "prod-006"],
+          "reason": "Good for letters and bills"
+        },
+        {
+          "id": "books",
+          "label": "Books and newspapers",
+          "products": ["prod-005", "prod-008", "prod-004"],
+          "reason": "Comfortable for longer reading"
+        },
+        {
+          "id": "labels",
+          "label": "Labels and medicine bottles",
+          "products": ["prod-001", "prod-006"],
+          "reason": "Makes small print on labels readable"
+        },
+        {
+          "id": "screens",
+          "label": "Phone or computer screens",
+          "products": ["prod-009", "prod-006"],
+          "reason": "Helps with phones and computers"
+        }
+      ]
+    },
+    {
+      "id": "hearing",
+      "label": "Hearing conversations",
+      "hint": "At home, on the phone, out",
+      "question": "Where is it hardest to hear?",
+      "details": [
+        { "id": "home", "label": "Conversations at home", "products": [], "reason": "" },
+        { "id": "phone", "label": "Phone calls", "products": [], "reason": "" },
+        { "id": "tv", "label": "TV and radio", "products": [], "reason": "" },
+        { "id": "alerts", "label": "Doorbells and alarms", "products": [], "reason": "" }
+      ]
+    },
+    {
+      "id": "moving",
+      "label": "Moving around the home",
+      "hint": "Walking, reaching, getting up",
+      "question": "What is hardest for you?",
+      "details": [
+        { "id": "walking", "label": "Walking around the home", "products": [], "reason": "" },
+        { "id": "reaching", "label": "Reaching things", "products": [], "reason": "" },
+        {
+          "id": "bed",
+          "label": "Using my phone in bed or a chair",
+          "products": ["prod-003"],
+          "reason": "Holds your phone so you don't have to"
+        },
+        {
+          "id": "dim-light",
+          "label": "Seeing in dim light",
+          "products": ["prod-008"],
+          "reason": "Bright light where you need it"
+        }
+      ]
+    },
+    {
+      "id": "cooking",
+      "label": "Cooking and eating",
+      "hint": "Preparing food, holding cutlery",
+      "question": "Which part is hardest?",
+      "details": [
+        {
+          "id": "measuring",
+          "label": "Weighing and measuring",
+          "products": ["prod-002"],
+          "reason": "Reads the weight out loud"
+        },
+        {
+          "id": "appliances",
+          "label": "Finding buttons on appliances",
+          "products": ["prod-011"],
+          "reason": "Marks buttons so you can feel them"
+        },
+        {
+          "id": "timing",
+          "label": "Keeping track of time",
+          "products": ["prod-007"],
+          "reason": "Tells you the time out loud"
+        },
+        { "id": "cutlery", "label": "Holding cutlery", "products": [], "reason": "" }
+      ]
+    },
+    {
+      "id": "screens",
+      "label": "Using a phone or computer",
+      "hint": "Typing, tapping, reading screens",
+      "question": "What do you use most?",
+      "details": [
+        {
+          "id": "typing",
+          "label": "Typing on a keyboard",
+          "products": ["prod-009"],
+          "reason": "Keys that are easy to see"
+        },
+        {
+          "id": "holding",
+          "label": "Holding a phone or tablet",
+          "products": ["prod-003"],
+          "reason": "Holds the screen at the right angle"
+        },
+        {
+          "id": "small-text",
+          "label": "Reading small text on screens",
+          "products": ["prod-006", "prod-009"],
+          "reason": "Makes small text bigger"
+        }
+      ]
+    },
+    {
+      "id": "talking",
+      "label": "Talking with others",
+      "hint": "Speaking, being understood",
+      "question": "What would help most?",
+      "details": [
+        {
+          "id": "understood",
+          "label": "Being understood when I speak",
+          "products": [],
+          "reason": ""
+        },
+        { "id": "phone", "label": "Talking on the phone", "products": [], "reason": "" },
+        {
+          "id": "phrases",
+          "label": "Saying phrases at the touch of a button",
+          "products": [],
+          "reason": ""
+        }
+      ]
+    }
+  ],
+  "hands": [
+    {
+      "id": "small-buttons",
+      "label": "Small buttons are hard for me",
+      "summary": "small buttons are hard",
+      "tags": ["Large buttons", "One button", "Hands-free"]
+    },
+    {
+      "id": "one-hand",
+      "label": "I mostly use one hand",
+      "summary": "you mostly use one hand",
+      "tags": ["Hands-free", "One-handed use", "One button"]
+    },
+    {
+      "id": "shake",
+      "label": "My hands shake",
+      "summary": "your hands shake",
+      "tags": ["Steady", "Hands-free"]
+    },
+    {
+      "id": "no-charging",
+      "label": "I prefer not to charge batteries",
+      "summary": "no charging",
+      "avoidTags": ["Rechargeable"]
+    }
+  ],
+  "tagReasons": {
+    "Large buttons": "Large buttons that are easy to press",
+    "One button": "Works with a single button",
+    "Hands-free": "Nothing to hold while you use it",
+    "One-handed use": "Works with one hand",
+    "Steady": "Stays steady on a table"
+  },
+  "budgets": [
+    { "id": "under-50", "label": "Under $50", "summary": "under $50", "max": 50 },
+    { "id": "50-150", "label": "$50 to $150", "summary": "$50 to $150", "min": 50, "max": 150 },
+    { "id": "any", "label": "No limit", "summary": "" }
+  ]
+}

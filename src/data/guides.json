@@ -1,0 +1,144 @@
+[
+  {
+    "id": "digital-magnifier",
+    "title": "How to choose a digital magnifier",
+    "description": "Screen size, magnification range and portability — what actually matters when you are reading a letter at the kitchen table, and what the spec sheet will not tell you.",
+    "readTime": "6 min read",
+    "image": "/images/guides/digital-magnifier-guide.jpg",
+    "alt": "",
+    "href": "/guides/digital-magnifier",
+    "related": ["prod-001", "prod-005", "prod-006"],
+    "body": [
+      {
+        "heading": "Start with what you want to read",
+        "paragraphs": [
+          "Letters and bills need a different tool from medicine labels or a newspaper. Write down the three things you most want to read again. Bring that list when you compare magnifiers, and test with those exact things if you can.",
+          "For short reading, like a price tag or a label, a handheld magnifier is often enough. For longer reading, a stand or video magnifier is kinder on your arms and eyes."
+        ]
+      },
+      {
+        "heading": "Magnification: more is not always better",
+        "paragraphs": [
+          "Higher magnification shows fewer words at once, so you move the magnifier more. Most people reading letters do well between 3× and 5×. Pick the lowest level that lets you read comfortably.",
+          "Video magnifiers let you change the level and switch to high-contrast colours, such as yellow text on black. Many people find that more useful than a bigger number."
+        ]
+      },
+      {
+        "heading": "Screen size and portability",
+        "paragraphs": [
+          "A bigger screen shows more text, but it is heavier to carry. If you mostly read at one table, choose comfort over size. If you want it in a bag for shopping or appointments, choose something that fits in one hand.",
+          "Check the battery: how long it lasts, and whether you are happy charging it. If you are not, a magnifier that takes normal batteries may suit you better."
+        ]
+      },
+      {
+        "heading": "Try before you decide",
+        "paragraphs": [
+          "Every magnifier we sell can be returned within 30 days. Use it at home with your own letters and lighting. If it is not right, call us and we will help you find one that is."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "adapting-your-home",
+    "title": "Adapting your home without renovating",
+    "description": "Small changes that make a big difference: lighting, grab points, clear paths and simple markers, all without builders.",
+    "readTime": "8 min read",
+    "image": "/images/guides/adapting-your-home.png",
+    "alt": "",
+    "href": "/guides/adapting-your-home",
+    "related": ["prod-008", "prod-011", "prod-003"],
+    "body": [
+      {
+        "heading": "Light first",
+        "paragraphs": [
+          "Good light helps with almost everything: reading, cooking, and seeing steps and edges. Add bright, even light where you do close work, and plug-in night lights on the way to the bathroom.",
+          "Choose bulbs that do not flicker, and place lamps so they light the task, not your eyes."
+        ]
+      },
+      {
+        "heading": "Clear paths",
+        "paragraphs": [
+          "Walk your usual routes and remove anything you might trip on, such as loose rugs and trailing cables. Keep the things you use every day between waist and shoulder height, so you do not need to bend or climb."
+        ]
+      },
+      {
+        "heading": "Markers you can feel",
+        "paragraphs": [
+          "Bump dots on the oven, microwave and washing machine let you find the setting you use most by touch. Put one on the 'start' button and one on your usual temperature. You can add more later, but fewer is easier to learn."
+        ]
+      },
+      {
+        "heading": "Ask for help",
+        "paragraphs": [
+          "Many local councils and charities offer free home safety checks. An occupational therapist can also suggest changes that fit how you live."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hearing-amplifier-questions",
+    "title": "Questions to ask before buying a hearing amplifier",
+    "description": "What an amplifier can and cannot do, how it differs from a hearing aid, and the questions that help you choose.",
+    "readTime": "5 min read",
+    "image": "/images/guides/hearing-amplifier-questions.jpg",
+    "alt": "",
+    "href": "/guides/hearing-amplifier-questions",
+    "related": [],
+    "body": [
+      {
+        "heading": "Amplifier or hearing aid?",
+        "paragraphs": [
+          "A personal amplifier makes nearby sounds louder. A hearing aid is set up for your hearing by a professional. If you have not had a hearing test, start there: it is often free, and it tells you what kind of help will work."
+        ]
+      },
+      {
+        "heading": "Where will you use it?",
+        "paragraphs": [
+          "Think about the situations that are hardest. One-to-one conversations at home, the TV, phone calls and busy cafés each need something different. Some amplifiers have a microphone you can place near the person speaking, which helps a lot in noisy rooms."
+        ]
+      },
+      {
+        "heading": "Questions to ask",
+        "paragraphs": [
+          "Can I change the volume without looking? How long does the battery last, and how do I charge it? Does it work with my phone? Can I return it if it does not help? Good sellers will answer all of these plainly."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "low-vision-phone-setup",
+    "title": "Setting up a phone for someone with low vision",
+    "description": "The built-in settings that make a phone easier to see and use, step by step, for iPhone and Android.",
+    "readTime": "4 min read",
+    "image": "/images/guides/low-vision-phone-setup.jpg",
+    "alt": "",
+    "href": "/guides/low-vision-phone-setup",
+    "related": ["prod-003", "prod-009"],
+    "body": [
+      {
+        "heading": "Make text bigger and bolder",
+        "paragraphs": [
+          "Both iPhone and Android let you increase the text size and make it bold in the Display or Accessibility settings. Go up one step at a time until it is comfortable, not as large as possible."
+        ]
+      },
+      {
+        "heading": "Zoom and magnifier",
+        "paragraphs": [
+          "Turn on Zoom (iPhone) or Magnification (Android) to enlarge any part of the screen with a gesture. Both phones also have a magnifier that uses the camera, which is handy for labels and menus."
+        ]
+      },
+      {
+        "heading": "Let the phone read aloud",
+        "paragraphs": [
+          "Spoken content (iPhone) and Select to Speak (Android) read the selected text out loud. For full screen reading, VoiceOver and TalkBack are built in, but they change how the phone works, so learn them with someone who can help."
+        ]
+      },
+      {
+        "heading": "Hold it comfortably",
+        "paragraphs": [
+          "A phone holder keeps the screen at a steady angle, so you can lean in without holding it. This helps if your hands get tired or shake."
+        ]
+      }
+    ]
+  }
+]
