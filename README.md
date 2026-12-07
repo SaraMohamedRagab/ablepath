@@ -20,23 +20,18 @@ The cart, wishlist, account and preferences are kept in `localStorage`, so they 
 
 ## Accessibility
 
-The accessibility preferences panel lets people change the site to suit them:
+You can open the accessibility preferences from the header and change how the site looks: dark mode, high contrast, bigger text, more space between lines, underlined links, an easier-to-read font, or no animations. The choices are remembered next time.
 
-- Light, dark, high contrast or match-my-device theme
-- Larger text and wider line spacing
-- Underlined links, an easier-to-read font, and paused animations
+I also made sure that:
 
-Other things I paid attention to:
+- you can use the whole site with only a keyboard, and always see where you are
+- screen readers read out the new page title when you move to another page
+- menus, the cart and pop-ups close with Escape and put you back where you were
+- if a form has mistakes, they are listed at the top with links to each field
+- text has enough contrast in every theme
+- nothing breaks on a phone or with the biggest text size
 
-- Everything works with a keyboard, with a clear focus ring on every control
-- Focus moves to the page heading on every page change, so screen readers announce the new page
-- Menus, the cart drawer and dialogs handle focus properly and close with Escape
-- Forms show an error summary that links to each field, with hints and errors connected to the inputs
-- Status messages (added to cart, signed out, results found) are announced with live regions
-- Colours meet WCAG AA contrast in every theme
-- Layouts hold up on phone screens and with the largest text setting
-
-Every page was scanned with [axe-core](https://github.com/dequelabs/axe-core) in each theme and at phone and desktop sizes, with no violations. Automated tools only catch part of the problems, so I'm also testing with a screen reader.
+I checked every page with the axe accessibility checker in each theme, on phone and desktop sizes. Next I'm testing it with the NVDA screen reader.
 
 ## Built with
 
@@ -55,7 +50,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:5173.
+Then open `localhost:5173` in your browser.
 
 Other scripts:
 
@@ -78,7 +73,3 @@ src/
 ```
 
 Products and categories live in `src/data`, so adding a product is a JSON change. A category with no products shows as "Coming soon" until one is added.
-
-## Deploying
-
-It's a single-page app, so the host has to send every URL to `index.html`, otherwise reloading a page like `/vision` gives a 404. On Netlify that's a `_redirects` file in `public/` with `/* /index.html 200`. On Vercel it's a rewrite in `vercel.json`.
