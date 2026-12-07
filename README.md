@@ -2,6 +2,8 @@
 
 An online shop for accessibility products: magnifiers, talking devices, mobility and daily living aids. I designed it in Figma and built it in React, with accessibility as the main focus rather than an add-on.
 
+**[Live site](https://ablepath.netlify.app)** · **[Figma design](https://www.figma.com/design/hwBRRMApGetochpV3sgXVu/Acess-Shop-Project)**
+
 ![AblePath homepage](docs/homepage.png)
 
 ## What you can do
