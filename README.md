@@ -2,21 +2,17 @@
 
 An online shop for accessibility products: magnifiers, talking devices, mobility and daily living aids. I designed it in Figma and built it in React, with accessibility as the main focus rather than an add-on.
 
-This is a **portfolio demo**. There is no backend: signing in, placing orders and payments are simulated in the browser and nothing is sent or charged.
-
 ![AblePath homepage](docs/homepage.jpg)
 
 ## What you can do
 
 - Shop by need (Vision, Mobility, Daily living), then narrow down by task, like reading or using screens
 - Search products, filter and sort a category, and load more results
-- Add to cart, change quantities, and go through checkout (use the test card `4242 4242 4242 4242`)
+- Add to cart, change quantities, and go through checkout
 - Save products to a wishlist
 - Answer a few questions in "Find what fits you" to get suggested products
 - Create an account, sign in, and see sample orders, details and addresses
 - Read buying guides and write a product review
-
-The cart, wishlist, account and preferences are kept in `localStorage`, so they survive a reload.
 
 ## Accessibility
 
@@ -31,7 +27,7 @@ I also made sure that:
 - text has enough contrast in every theme
 - nothing breaks on a phone or with the biggest text size
 
-I checked every page with the axe accessibility checker in each theme, on phone and desktop sizes. Next I'm testing it with the NVDA screen reader.
+I checked every page with the axe accessibility checker in each theme, on phone and desktop sizes.
 
 ## Built with
 
@@ -71,5 +67,3 @@ src/
   store/        Redux slices and localStorage saving
   utils/        small helpers (search, email check, product finder)
 ```
-
-Products and categories live in `src/data`, so adding a product is a JSON change. A category with no products shows as "Coming soon" until one is added.
